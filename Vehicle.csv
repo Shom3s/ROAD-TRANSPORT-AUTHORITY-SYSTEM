@@ -1,0 +1,2 @@
+VehicleID,Registration_Number,Brand,Model,Color,EngineCapacity,RoadTax,OwnerID,VehicleType,OwnershipType,Region,Manufacturing_Year,RoadTax_Expiry_Date
+53,ALD1423,Proton,X70,Blue,2000,380.000000,8,Saloon,Private,Peninsular Malaysia,2021,2026-02-19
